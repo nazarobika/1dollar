@@ -1,17 +1,10 @@
-THE $1 PROJECT — CLOUDFLARE PAGES UPLOAD
+THE $1 PROJECT
 
 Files:
 - index.html
 - style.css
 - script.js
 
-Deploy:
-1. Extract this ZIP on your device.
-2. In Cloudflare, open Workers & Pages → Create → Pages → Upload assets.
-3. Upload the extracted folder (or select the ZIP if the uploader offers ZIP upload).
-4. Give the project a name such as the-one-dollar-project and deploy.
-
-Important:
 - This is a static information page. It does NOT process payments or automatically verify transactions.
 - The progress total is intentionally $0 until you manually verify and update it.
 - The page says contributions go to the personal wallet shown.
