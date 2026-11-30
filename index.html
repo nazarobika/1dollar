@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151f">
+  <meta name="description" content="A social experiment: what happens if 100 million people each contribute one dollar?">
+  <title>The $1 Project — 100 million people, $1 each</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="The one dollar project home"><span class="brand-mark">$</span> the $1 project</a>
+    <a class="top-link" href="#how">how it works <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> AN OPEN SOCIAL EXPERIMENT</div>
+      <h1>what if we all<br><span>gave just $1?</span></h1>
+      <p class="intro">100 million people. One dollar each. A simple experiment in what people can do together.</p>
+      <a class="primary-button" href="#donate">take part <span aria-hidden="true">↓</span></a>
+      <div class="hero-note">Completely voluntary · No pressure · Be sure you understand the details</div>
+    </section>
+
+    <section class="progress-card" aria-labelledby="progress-heading">
+      <div class="progress-head">
+        <div>
+          <div class="section-kicker">THE BIG GOAL</div>
+          <h2 id="progress-heading">$100,000,000</h2>
+        </div>
+        <div class="progress-percent" id="percent">0.000%</div>
+      </div>
+      <div class="track" role="progressbar" aria-label="Reported amount raised" aria-valuemin="0" aria-valuemax="100000000" aria-valuenow="0">
+        <div class="fill" id="progress-fill"></div>
+      </div>
+      <div class="progress-foot">
+        <span><strong id="raised">$0</strong> reported</span>
+        <span>goal: $100M</span>
+      </div>
+      <p class="small-note">The total starts at zero and is updated manually after incoming transfers are checked. It is not a live blockchain counter.</p>
+    </section>
+
+    <section class="donate-section" id="donate">
+      <div class="section-kicker">YOUR TURN</div>
+      <h2>one dollar makes you part of the experiment</h2>
+      <p class="body-copy">If you'd like to participate, you can send a voluntary contribution in native USDC on Polygon PoS to the wallet below.</p>
+
+      <div class="payment-box">
+        <div class="payment-label"><span class="network-dot"></span> ACCEPTED ASSET</div>
+        <div class="asset-row">
+          <div class="coin-icon">$</div>
+          <div><strong>USDC</strong><small>Polygon PoS · native USDC only</small></div>
+          <span class="amount-tag">≈ $1</span>
+        </div>
+        <div class="warning"><strong>Important:</strong> send only native USDC on Polygon PoS. Do not send USDC on Ethereum, USDC.e, POL, or any other token/network. Crypto transfers generally cannot be reversed.</div>
+        <div class="wallet-label">RECIPIENT WALLET</div>
+        <div class="wallet-address" id="wallet">0xAe13f83260Fd8DdF2Ea90EDD7350aaC39Ffc4273</div>
+        <button class="copy-button" id="copy-wallet" type="button">copy wallet address <span aria-hidden="true">⧉</span></button>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        <a class="explorer-link" href="https://polygonscan.com/address/0xAe13f83260Fd8DdF2Ea90EDD7350aaC39Ffc4273" target="_blank" rel="noopener noreferrer">view public wallet on Polygonscan ↗</a>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-kicker">THE PROCESS</div>
+      <h2>how it works</h2>
+      <div class="steps">
+        <article class="step"><span>01</span><div><h3>Choose freely</h3><p>Only participate if you want to. There is no minimum and no expectation that you send money.</p></div></article>
+        <article class="step"><span>02</span><div><h3>Check the network</h3><p>Use native USDC on Polygon PoS and double-check the full recipient address before confirming.</p></div></article>
+        <article class="step"><span>03</span><div><h3>Verify the transfer</h3><p>Contributions are counted only after they are independently checked on the public blockchain.</p></div></article>
+      </div>
+    </section>
+
+    <section class="transparency">
+      <div class="section-kicker">PLEASE READ</div>
+      <h2>full transparency</h2>
+      <p>This is a personal social experiment, not a registered charity, nonprofit, investment, or promise of financial return. Contributions go directly to the personal wallet displayed on this page and are controlled by its owner. The funds are not held in escrow and are not automatically refunded. Do not send money you cannot afford to lose.</p>
+      <p>The project creator is responsible for updating the reported total. The displayed progress is not independently audited. Crypto transfers are public and generally irreversible. Always verify the network, token, and address in your own wallet before sending.</p>
+      <p class="token-info">Native USDC on Polygon PoS contract: <code>0x3c499c542cef5e3811e1192ce70d8cc03d5c3359</code> · <a href="https://www.circle.com/multi-chain-usdc/polygon" target="_blank" rel="noopener noreferrer">verified with Circle ↗</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#"><span class="brand-mark">$</span> the $1 project</a>
+    <span>an experiment, one person at a time</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
